@@ -1,0 +1,82 @@
+/* Beck Electrical Solutions Ltd: small additions to Tailwind */
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+:focus-visible {
+  outline: 3px solid #F2A900;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(246, 247, 249, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(246, 247, 249, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+dialog.legal-dialog {
+  width: min(44rem, calc(100% - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  color: #0F1720;
+  background: #ffffff;
+  box-shadow: 0 25px 60px rgba(15, 23, 32, 0.35);
+}
+
+dialog.legal-dialog::backdrop {
+  background: rgba(15, 23, 32, 0.7);
+}
+
+.legal-body h3 {
+  font-family: Barlow, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #1B2A41;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.legal-body p,
+.legal-body li {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #334155;
+}
+
+.legal-body p + p {
+  margin-top: 0.75rem;
+}
+
+.legal-body ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.legal-body li + li {
+  margin-top: 0.35rem;
+}
+
+.legal-body a {
+  color: #1B2A41;
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
